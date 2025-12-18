@@ -13,3 +13,9 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+let getJohnData = async () => {
+  const data = await getJohnProfile();
+  console.log(data);
+}
+
+getJohnData();
