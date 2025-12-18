@@ -13,3 +13,7 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+async function getData() {
+  console.log(await getJohnProfile());
+}
+getData()
